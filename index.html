@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+    <title>DG - Importaciones</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./main.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="./images/logo.png" alt="dgLogo">
+        <nav>
+            <ul>
+                <li><a href="">Acerca de Nosotros</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Descubre la Innovación en Movimiento</h1>
+        <p>Explora nuestra gama de vehículos diseñados para tu estilo de vida.</p>
+        <a href="#vehicles" class="cta-button">Ver Inventario</a>
+    </section>
+
+    <section id="vehicles" class="vehicles">
+        <h2>Nuestros Vehículos</h2>
+        <div class="vehicle-grid">
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <img src="./images/sequoia.png" alt="">
+                </div>
+                <h3>Toyota Sequoia Limited 2025</h3>
+                <p>📌 0 km – Modelo 2025
+                🏆 Versión Limited: lujo funcional, amplio espacio y tecnología avanzada
+                🌍 Disponible para importación personalizada</p>
+                <a href="#" class="open-modal-btn">Más Información</a>
+            </div>
+
+            <div id="modalContainer" class="modal-container">
+                <div class="modal-content">
+                    <span class="close-btn">&times;</span>
+                    <iframe id="vehicleIframe" src="https://toyotaresalevalue.com/2024-sequoia-hybrid-tour/" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <img src="./images/carro1.png" alt="">
+                </div>
+                <h3>Toyota Sequoia Capstone 2025 – Híbrida</h3>
+                <p>
+                    La máxima expresión de lujo, potencia y tecnología.
+                    📍 0 km – Modelo 2025
+                    🔋 Sistema híbrido i-FORCE MAX
+                    🏆 Versión Capstone: acabados artesanales, confort absoluto y equipamiento de última generación
+                </p>
+                <a href="#">Más Información</a>
+            </div>
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <img src="./images/carro2.png" alt="">
+                </div>
+                <h3>Vehículo 2</h3>
+                <p>Descripción breve del vehículo.</p>
+                <a href="#">Más Información</a>
+            </div>
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <img src="./images/carro3.png" alt="">
+                </div>
+                <h3>Vehículo 3</h3>
+                <p>Descripción breve del vehículo.</p>
+                <a href="#">Más Información</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <h2>¿Tienes alguna duda?</h2>
+            <p>Pregunta a nuestro asistente de IA y encuentra el vehículo perfecto para ti. Nuestro experto virtual está disponible 24/7 para resolver tus dudas sobre modelos, características y opciones de importación.</p>
+            <div id="messages" class="chat-container"></div>
+            <form class="ai-query-form" onsubmit="event.preventDefault(); sendMessage();">
+                <input type="text" class="ai-input" placeholder="Escribe tu pregunta sobre modelos, características o financiamiento..." id="userInput">
+                <button type="submit" class="cta-button" id="sendBtn">Enviar Pregunta</button>
+            </form>
+
+            <div class="faq-section">
+                <h3>Preguntas Frecuentes</h3>
+                <div class="faq-item">
+                    <h4>¿Cuánto tiempo toma la importación de un vehículo?</h4>
+                    <p>El tiempo de importación varía según el origen y el modelo, generalmente oscilando entre 6 y 8 semanas. Te proporcionamos un seguimiento detallado en cada etapa del proceso.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>¿Puedo personalizar mi vehículo?</h4>
+                    <p>Sí, ofrecemos opciones de personalización completas. Puedes elegir el color exterior, el tipo de interior, los paquetes de equipamiento y los accesorios que desees.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>¿Ofrecen financiamiento para la importación?</h4>
+                    <p>Colaboramos con diversas instituciones financieras para ofrecerte planes de financiamiento que se adapten a tus necesidades. Te asesoramos para que obtengas las mejores condiciones.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>¿El precio incluye todos los trámites de importación?</h4>
+                    <p>Sí, el precio final que te ofrecemos incluye todos los costos de importación, aduanas e impuestos, para que no tengas sorpresas al recibir tu vehículo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contacto</h2>
+        <p>¿Listo para encontrar tu próximo vehículo? Contáctanos hoy.</p>
+        <p><a href="mailto:info@dgimports.com">info@dgimports.com</a> | +123 456 7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 DG Importaciones. Todos los derechos reservados.</p>
+        <p><a href="#">Política de Privacidad</a> | <a href="#">Términos y Condiciones</a></p>
+    </footer>
+</body>
+</html>
